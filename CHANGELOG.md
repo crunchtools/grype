@@ -7,6 +7,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 ### Changed
+- ci.yml's `gate` job gains `id-token: write`, so sdlc's scott-rules check can ask the Ashigaru Desk whether Scott approved a fenced rule change (a2271).
 - `fleet-images.conf` scans `quay.io/crunchtools/newsletter` and
   `quay.io/crunchtools/spanish`, the new names of `kill-the-newsletter` and
   `mundo-de-palabras` (a1401). The old Quay repositories are being deleted.
